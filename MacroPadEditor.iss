@@ -1,7 +1,7 @@
 [Setup]
 AppId={{8F3B2A1E-6C4D-4E9A-9B7F-2D1E5A8C3F01}
 AppName=MacroPad Studio
-AppVersion=1.1
+AppVersion=2.0
 AppPublisher=MacroPad Studio
 VersionInfoDescription=MacroPad Studio Installer
 DefaultDirName={localappdata}\Programs\MacroPadStudio
